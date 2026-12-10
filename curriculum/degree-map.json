@@ -1,0 +1,35 @@
+{
+  "program": "Systematic Theology",
+  "orientation": "Ecumenical",
+  "pace": "Self-paced",
+  "starting_placement": "Associate-level foundations",
+  "progression": [
+    {
+      "stage": "Associate foundations",
+      "purpose": "Build theological vocabulary, biblical literacy, historical orientation, academic reading, and introductory writing.",
+      "assessment": "Short reflections, quizzes, guided passage analysis, and introductory synthesis."
+    },
+    {
+      "stage": "Bachelor's-level breadth",
+      "purpose": "Survey major doctrinal loci, biblical corpora, church history, ethics, and comparative traditions; strengthen argumentation.",
+      "assessment": "Research essays, exams, integrative papers."
+    },
+    {
+      "stage": "Master's-level specialization",
+      "purpose": "Advanced seminars, critical engagement with primary sources, methods, and a focused thesis.",
+      "assessment": "Seminar papers, literature review, thesis."
+    },
+    {
+      "stage": "Doctoral-level inquiry",
+      "purpose": "Original research, historiography, methodological rigor, and contribution to a defined field.",
+      "assessment": "Comprehensive exams, dissertation proposal, dissertation, defense-style review."
+    }
+  ],
+  "principles": [
+    "competency-based progression",
+    "ecumenical breadth without erasing doctrinal distinctions",
+    "primary sources and scholarly secondary literature",
+    "lectures plus readings, writing, quizzes, and cumulative assessment",
+    "transparent citation and academic integrity"
+  ]
+}
